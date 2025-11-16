@@ -1,0 +1,15 @@
+{
+  "working_directory": "/home/vp/Data/Pihoo/single_cell_research_paper_work",
+  "verbose": false,
+  "is_create_seurat_from_raw": false,
+  "raw_counts_path": "GSE149614/GSE149614_HCC.scRNAseq.S71915.count.txt.gz",
+  "metadata_path": "GSE149614/GSE149614_HCC.metadata.updated.txt.gz",
+  "project_name": "GSE149614",
+  "output_folder": "output",
+  "data_folder": "data",
+  "plot_folder": "output/plots",
+  "initial_seurat_rds_filename": "seurat_raw_created.rds",
+  "final_seurat_rds_filename": "seurat_final_processed.rds"
+}
+
+
